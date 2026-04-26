@@ -4,12 +4,12 @@ Nesta atividade, você dará os primeiros passos com JavaScript, explorando na p
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: João Antônio Sales Moreira
+- Matrícula:924269
 
-## Print do console do navegador
+## Print do console do navegação
 
-<<  COLOQUE A IMAGEM AQUI >>
+![Print do console](printconso.png)
 
 
 (*) Utilize as ferramentas do desenvolvedor do seu navegador para colocar no modo responsivo, escolha um celular qualquer e recarregue a página antes de tirar o print. 
